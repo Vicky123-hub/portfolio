@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicky Kumar Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="crt-frame">
+        <header class="topbar">
+            <div class="lights"><span class="l1"></span><span class="l2"></span><span class="l3"></span></div>
+            <nav>
+                <ul>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#skills">skills</a></li>
+                    <li><a href="#projects">projects</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="prompt-line">guest@vicky-portfolio:~$ whoami<span class="cursor"></span></div>
+            <h1 class="name">Vicky <span>Kumar</span></h1>
+            <div class="role-type"><span id="roleText"></span><span class="bar">_</span></div>
+            <p class="hero-desc">
+                B.Tech Computer Science student focused on Software Engineering with strong foundations in Java, Data
+                Structures & Algorithms, Python, HTML, CSS, and JavaScript. I enjoy building practical software, solving
+                algorithmic problems, and continuously improving my engineering skills through real-world projects.
+            </p>
+            <div class="hero-cta">
+                <button class="btn"
+                    onclick="document.getElementById('projects').scrollIntoView()">view_projects()</button>
+                <button class="btn ghost"
+                    onclick="document.getElementById('contact').scrollIntoView()">./contact.sh</button>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="sec-title"><span class="num">01</span>about</h2>
+            <div class="about-grid">
+                <div>
+                    <div class="field-row">
+                        <div class="k">institution</div>
+                        <div class="v">ITER, SOA University</div>
+                    </div>
+                    <div class="field-row">
+                        <div class="k">degree</div>
+                        <div class="v">B.Tech, Computer Science</div>
+                    </div>
+                    <div class="field-row">
+                        <div class="k">location</div>
+                        <div class="v">Bhubaneswar, India</div>
+                    </div>
+                    <div class="field-row">
+                        <div class="k">coursework</div>
+                        <div class="v">
+                            Data Structures & Algorithms<br>
+                            Object-Oriented Programming<br>
+                            Database Fundamentals<br>
+                            Software Engineering<br>
+                            Artificial Intelligence
+                        </div>
+                    </div>
+                    <div class="field-row">
+                        <div class="k">status</div>
+                        <div class="v" style="color:var(--ok)">open_to_opportunities: true</div>
+                    </div>
+                </div>
+                <div style="color:var(--text-dim); font-size:13.5px;">
+                    <p>
+                        I enjoy solving problems that require logical thinking and efficient solutions, which is why
+                        Data Structures and Algorithms became one of my favorite areas of computer science. Beyond
+                        coursework, I build software projects in Java and Python to strengthen my understanding of
+                        object-oriented programming, software design, and clean coding practices.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Currently, I'm sharpening my DSA skills, learning software engineering best practices, and
+                        expanding my knowledge of machine learning. My goal is to become a software engineer who builds
+                        reliable, maintainable, and user-focused applications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="highlights">
+
+            <h2 class="sec-title">
+                <span class="num">02</span>why hire me
+            </h2>
+
+            <div class="highlight-grid">
+
+                <div class="highlight-card">
+                    <h3>Problem Solver</h3>
+                    <p>
+                        Strong foundation in Data Structures and Algorithms with consistent practice solving coding
+                        problems efficiently.
+                    </p>
+                </div>
+
+                <div class="highlight-card">
+                    <h3>Software Development</h3>
+                    <p>
+                        Comfortable building complete Java and Python applications using object-oriented programming
+                        principles.
+                    </p>
+                </div>
+
+                <div class="highlight-card">
+                    <h3>Continuous Learner</h3>
+                    <p>
+                        Actively learning software engineering, machine learning, and writing cleaner, more maintainable
+                        code.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="skills">
+            <h2 class="sec-title"><span class="num">03</span>skills — top -o cpu</h2>
+            <div class="proc-list" id="procList">
+                <div class="proc" data-pct="88"><span class="pname">Java</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="82"><span class="pname">Python</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="90"><span class="pname">DSA</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="75"><span class="pname">HTML / CSS</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="70"><span class="pname">DBMS / SQL</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="68"><span class="pname">Pandas / NumPy</span>
+                    <div class="meter"><i></i></div><span class="pct">0%</span>
+                </div>
+                <div class="proc" data-pct="82">
+                    <span class="pname">JavaScript</span>
+                    <div class="meter"><i></i></div>
+                    <span class="pct">0%</span>
+                </div>
+
+                <div class="proc" data-pct="80">
+                    <span class="pname">Git & GitHub</span>
+                    <div class="meter"><i></i></div>
+                    <span class="pct">0%</span>
+                </div>
+
+                <div class="proc" data-pct="72">
+                    <span class="pname">Scikit-Learn</span>
+                    <div class="meter"><i></i></div>
+                    <span class="pct">0%</span>
+                </div>
+
+                <div class="proc" data-pct="68">
+                    <span class="pname">NLTK</span>
+                    <div class="meter"><i></i></div>
+                    <span class="pct">0%</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+
+            <h2 class="sec-title"><span class="num">04</span>projects</h2>
+
+            <div class="filter-row" id="filterRow">
+                <button class="active" data-filter="all">all</button>
+                <button data-filter="java">java</button>
+                <button data-filter="python">python</button>
+                <button data-filter="web">web</button>
+            </div>
+
+            <div class="proj-grid" id="projGrid">
+
+                <div class="proj-card" data-tags="java">
+                    <div class="status">● stable</div>
+                    <h3>Personal Financial Tracker</h3>
+
+                    <p>
+                        Feature-rich Java application featuring secure authentication, income and expense tracking,
+                        recurring transactions, CSV-based persistence, monthly financial reports, and budget management
+                        using object-oriented design principles.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>Java</span>
+                        <span>OOP</span>
+                        <span>CSV</span>
+                        <span>CLI</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/JavaPersonalFinancialTracker" target="_blank">GitHub
+                            ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="python web">
+
+                    <div class="team-badge"> Team Project</div>
+
+                    <h3>EduGuard – Hackathon Project</h3>
+
+                    <p>
+                        Team hackathon project for an AI-powered student counseling platform. Contributed to planning,
+                        implementation, and integration while collaborating with teammates to build a working prototype.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>React</span>
+                        <span>FastAPI</span>
+                        <span>ML</span>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/EduGaurd-test-" target="_blank">GitHub ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="python">
+
+                    <div class="status">● stable</div>
+
+                    <h3>Sentiment Analysis</h3>
+
+                    <p>
+                        NLP project using TF-IDF, NLTK and Support Vector Machine to classify text as Positive, Negative
+                        or Neutral.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>Python</span>
+                        <span>NLP</span>
+                        <span>SVM</span>
+                        <span>Scikit-Learn</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/sentiment_AnalysisThroghText" target="_blank">GitHub
+                            ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="python">
+
+                    <div class="status">● stable</div>
+
+                    <h3>Lung Cancer Prediction</h3>
+
+                    <p>
+                        Compared Logistic Regression, Random Forest, Decision Tree, KNN and SVM models to predict lung
+                        cancer from patient symptoms.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>Machine Learning</span>
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Scikit-Learn</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/Lung_cancer_prediction_model" target="_blank">GitHub
+                            ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="java">
+
+                    <div class="status">● stable</div>
+
+                    <h3>Debt & Credit Manager</h3>
+
+                    <p>
+                        Console-based Java application with authentication, CSV storage, debt management, financial
+                        summaries and persistent user data.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>Java</span>
+                        <span>CSV</span>
+                        <span>Authentication</span>
+                        <span>OOP</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/creditAndDebitTracker" target="_blank">GitHub ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="web">
+
+                    <div class="status">● stable</div>
+
+                    <h3>Amazon Clone</h3>
+
+                    <p>
+                        Responsive Amazon homepage clone built using HTML and CSS with reusable layouts, flexbox, grid
+                        and responsive design principles.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Responsive</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/Amazon-Frontend-Clone.git" target="_blank">GitHub ↗</a>
+                    </div>
+
+                </div>
+
+                <div class="proj-card" data-tags="web">
+
+                    <div class="status">● stable</div>
+
+                    <h3>Zomato Clone</h3>
+
+                    <p>
+                        Modern Zomato landing page clone built using HTML and CSS focusing on responsive UI, layout
+                        design and clean styling.
+                    </p>
+
+                    <div class="proj-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>UI</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/Vicky123-hub/Zomato-Frontend-Clone.git" target="_blank">GitHub ↗</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2 class="sec-title"><span class="num">05</span>contact</h2>
+
+            <div class="contact-wrapper">
+
+                <div>
+
+                    <div class="field-row">
+                        <div class="k">email</div>
+                        <div class="v">myEmail To write.</div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="k">github</div>
+                        <div class="v">
+                            <a href="https://github.com/Vicky123-hub" target="_blank">
+                                github.com/Vicky123-hub
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="k">linkedin</div>
+                        <div class="v">
+                            <a href="https://www.linkedin.com/in/vicky-kumar-b74620373" target="_blank">
+                                linkedin.com/in/vicky-kumar
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="k">status</div>
+                        <div class="v" style="color:var(--ok)">
+                            Available for Internship
+                        </div>
+                    </div>
+
+                </div>
+
+                <form class="term-form" id="contactForm">
+
+                    <label for="name">name</label>
+                    <input type="text" id="name" required>
+
+                    <label for="email">email</label>
+                    <input type="email" id="email" required>
+
+                    <label for="msg">message</label>
+                    <textarea id="msg" required></textarea>
+
+                    <button class="btn" type="submit">
+                        send_message()
+                    </button>
+
+                    <div class="form-msg" id="formMsg"></div>
+
+                </form>
+
+            </div>
+
+        </section>
+        <footer>
+            © 2026 Vicky Kumar • Designed and developed using HTML, CSS and JavaScript.
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
